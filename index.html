@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Numatec Toolkit</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#111618; --panel:#182024; --line:#26343a;
+    --ink:#eef3f4; --muted:#93a5ab; --brand:#AFC4CC; --cta:#FB6D2E;
+    --head:Poppins,"Helvetica Neue",Arial,sans-serif;
+    --body:"Helvetica Neue",Helvetica,Arial,sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--ink);font-family:var(--body);min-height:100vh;
+       display:flex;flex-direction:column}
+  .wrap{width:min(1080px,100% - 48px);margin:0 auto}
+  header{padding:64px 0 40px}
+  header img{width:220px;height:auto;display:block}
+  header h1{font-family:var(--head);font-weight:500;font-size:clamp(28px,4vw,40px);
+            margin-top:36px;letter-spacing:-.01em}
+  header h1 span{color:var(--cta)}
+  header p{color:var(--muted);font-size:17px;line-height:1.55;margin-top:12px;max-width:620px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px;padding-bottom:64px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:28px;
+        display:flex;flex-direction:column;gap:14px;text-decoration:none;color:inherit;
+        transition:transform .18s ease,border-color .18s ease}
+  a.card:hover{transform:translateY(-3px);border-color:var(--brand)}
+  a.card:focus-visible{outline:2px solid var(--cta);outline-offset:3px}
+  .tag{font-family:var(--head);font-size:12px;font-weight:500;letter-spacing:.08em;
+       text-transform:uppercase;color:var(--brand)}
+  .card h2{font-family:var(--head);font-weight:600;font-size:22px}
+  .card p{color:var(--muted);line-height:1.55;font-size:15px;flex:1}
+  .go{font-family:var(--head);font-weight:500;font-size:15px;color:var(--cta)}
+  .card.soon{opacity:.55}
+  .card.soon .go{color:var(--muted)}
+  footer{margin-top:auto;border-top:1px solid var(--line);padding:22px 0;color:var(--muted);font-size:13px}
+</style>
+</head>
+<body>
+  <header class="wrap">
+    <img src="assets/numatec-logo.png" alt="Numatec">
+    <h1>Toolkit<span>.</span></h1>
+    <p>Gli strumenti di lavoro per pianificare, proporre e raccontare le campagne: scegli un tool per aprirlo.</p>
+  </header>
+
+  <main class="wrap grid">
+    <a class="card" href="inventory/">
+      <span class="tag">Pianificazione</span>
+      <h2>DOOH Italia</h2>
+      <p>Mappa dell'inventory DOOH in Italia con filtri per area, tipologia, media owner e venue, budget e dati territoriali.</p>
+      <span class="go">Apri il tool →</span>
+    </a>
+    <a class="card" href="case-histories/">
+      <span class="tag">Vendita</span>
+      <h2>Case Histories</h2>
+      <p>Le case history filtrabili per canale, obiettivo, settore e mercato, con export PDF da condividere con il cliente.</p>
+      <span class="go">Apri il tool →</span>
+    </a>
+    <div class="card soon" aria-disabled="true">
+      <span class="tag">Creatività</span>
+      <h2>Formati Rich Media</h2>
+      <p>Catalogo dei formati rich media con esempi e listino.</p>
+      <span class="go">In arrivo</span>
+    </div>
+  </main>
+
+  <footer class="wrap">Numatec · uso interno e clienti</footer>
+</body>
+</html>
