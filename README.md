@@ -1,12 +1,6 @@
 # Numatec Toolkit
 
-Strumenti web di Numatec, pubblicati con GitHub Pages.
+Toolkit Numatec (Case Histories e Rich Media Formats), pubblicato con GitHub Pages.
 
-| Tool | Percorso |
-|---|---|
-| Pagina iniziale | `/` |
-| DOOH Italia (inventory) | `/inventory/` |
-| Case Histories | `/case-histories/` |
-
-Ogni tool è una cartella con il suo `index.html`. Per aggiornarne uno basta sostituire i file nella sua cartella.
-Le pagine hanno `noindex`, quindi non compaiono su Google.
+Tutto il toolkit è in un solo file, `index.html`: per aggiornarlo basta sostituire quel file.
+La pagina ha `noindex`, quindi non compare su Google.
