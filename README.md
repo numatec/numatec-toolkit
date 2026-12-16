@@ -7,7 +7,6 @@ Ogni progetto ha la sua cartella con dentro un solo file `index.html`: la cartel
 |---|---|---|
 | `/` (radice) | Numatec Toolkit (Case Histories e Rich Media Formats) | https://numatec.github.io/numatec-toolkit/ |
 | `coricelli/` | Report Coricelli 2026, protetto da password (cifrato AES-GCM) | https://numatec.github.io/numatec-toolkit/coricelli/ |
-| `courmayeur/` | Report finale Courmayeur DOOH Milano e Parigi 2026, protetto da password (cifrato AES-GCM) | https://numatec.github.io/numatec-toolkit/courmayeur/ |
 
 ## Aggiungere un progetto
 
